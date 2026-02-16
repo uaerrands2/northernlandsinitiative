@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us | Northern Lands Initiative</title>
+  <meta name="description" content="Learn about our NGO's history, leadership, and commitment to land tenure in northern Kenya.">
+  <!-- Google Fonts (same as global) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+  <!-- Global Styles -->
+  <link rel="stylesheet" href="css/global.css">
+  <!-- Page Specific Styles -->
+  <link rel="stylesheet" href="css/about.css">
+</head>
+<body>
+  <!-- Header placeholder – will be filled by global.js -->
+  <header></header>
+
+  <main>
+    <!-- Hero Section (video background, parallax, particles overlay) -->
+    <section class="hero" id="hero">
+      <!-- Video background container -->
+      <div class="hero-background">
+        <video class="hero-media" autoplay muted loop playsinline poster="https://images.unsplash.com/photo-1508186726110-5b0c2f0b78b6?q=80&w=2070&auto=format&fit=crop">
+          <source src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4" type="video/mp4">
+          <!-- fallback text if video not supported -->
+          Your browser does not support the video tag.
+        </video>
+      </div>
+      <!-- Dark overlay to improve text readability -->
+      <div class="hero-overlay"></div>
+      <!-- Particles canvas will be injected by particles.js (z-index 2, above overlay) -->
+      
+      <div class="container hero-content">
+        <h1 class="hero-title fade-in-up">About Northern Lands Initiative</h1>
+        <p class="hero-subtitle fade-in-up" style="font-style: italic;">Advocating Secure Land Tenure for Northern Communities</p>
+        <p class="fade-in-up" style="max-width: 700px; margin: 1.5rem auto;">
+          Northern Lands Initiative (NLI) is a dedicated non-governmental organization (NGO) committed to advancing sustainable land management, secure land tenure rights, and environmental stewardship in the semi-arid regions of northern Kenya. Operating in Mandera, Garissa, Isiolo, Marsabit, and Wajir counties, we address critical challenges such as land ownership disputes, environmental degradation, and community vulnerability. Founded in association with Shukri Associates, NLI empowers marginalized communities through expert advisory, research, and advocacy, fostering resilience in arid landscapes where land is both a lifeline and a legacy.
+        </p>
+        <div class="fade-in-up">
+          <a href="#leadership" class="btn btn-primary">Meet Our Leadership</a>
+        </div>
+        <!-- Play button (hidden by default) -->
+        <button id="hero-play-btn" class="hero-play" hidden>▶ Play background video</button>
+      </div>
+    </section>
+
+    <!-- History / Overview Section -->
+    <section class="section-padding">
+      <div class="container">
+        <h2 class="fade-in-up">Our History and Commitment</h2>
+        <div class="history-grid" style="display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: start;">
+          <div class="history-text">
+            <p class="fade-in-up">Established to bridge gaps in land governance, NLI emerged from the need to support northern Kenyan communities facing historical inequities in land ownership and resource access. Drawing on expertise from Shukri Associates, a leading law firm, we have been at the forefront of title deed facilitation, legal advisory, and environmental initiatives since our inception.</p>
+            <p class="fade-in-up" style="margin-top: 1.5rem;">In the face of semi-arid challenges like drought and degradation, NLI promotes innovative solutions, including community-led research and partnerships with local authorities. Our work ensures that vulnerable populations—often marginalized by geography and policy—gain secure tenure, enabling sustainable development and environmental conservation.</p>
+          </div>
+          <div class="history-images" style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+            <img src="https://images.unsplash.com/photo-1554995207-c18c203602cb?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Community leaders discussing land rights in northern Kenya." class="fade-in-up hover-scale" style="width:100%; border-radius:8px; aspect-ratio:4/3; object-fit:cover;">
+            <img src="https://images.unsplash.com/photo-1518837695005-208d78a19c34?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Tree planting initiative in semi-arid region." class="fade-in-up hover-scale" style="width:100%; border-radius:8px; aspect-ratio:4/3; object-fit:cover;">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Leadership Section (id="leadership") -->
+    <section id="leadership" class="section-padding bg-light">
+      <div class="container">
+        <h2 class="fade-in-up">Our Leadership Team</h2>
+        <p class="fade-in-up" style="max-width: 700px; margin: 0 auto 2.5rem; text-align: center;">Guided by experienced professionals, our board drives NLI's mission with dedication to land rights and community empowerment.</p>
+        
+        <div class="leadership-grid">
+          <!-- Card 1: Shukri Osman -->
+          <div class="leadership-card fade-in-up">
+            <img src="https://via.placeholder.com/300x300?text=Shukri+Osman" alt="Shukri Osman portrait" class="portrait">
+            <h3>Shukri Osman</h3>
+            <p class="role">Chairperson</p>
+            <p class="bio">As Chairperson, Shukri Osman brings over 15 years of expertise in land advocacy and policy reform in northern Kenya. With a background in law from Shukri Associates, Shukri has led initiatives securing title deeds for thousands of families, focusing on equitable access in semi-arid regions.</p>
+          </div>
+          <!-- Card 2: Christine Gesare Ototo -->
+          <div class="leadership-card fade-in-up">
+            <img src="https://via.placeholder.com/300x300?text=Christine+Gesare" alt="Christine Gesare Ototo portrait" class="portrait">
+            <h3>Christine Gesare Ototo</h3>
+            <p class="role">Treasurer, Board Member</p>
+            <p class="bio">Christine oversees financial strategy, ensuring sustainable funding for NLI's programs. Her experience in nonprofit management has optimized resources for environmental projects, including grants for tree-planting campaigns in drought-prone areas.</p>
+          </div>
+          <!-- Card 3: Mohamed Osman Ahmed -->
+          <div class="leadership-card fade-in-up">
+            <img src="https://via.placeholder.com/300x300?text=Mohamed+Osman" alt="Mohamed Osman Ahmed portrait" class="portrait">
+            <h3>Mohamed Osman Ahmed</h3>
+            <p class="role">Secretary</p>
+            <p class="bio">Mohamed manages administrative operations and documentation, with a strong track record in community outreach. He coordinates research on land tenure issues, bridging gaps between policymakers and marginalized groups in Mandera and Wajir.</p>
+          </div>
+          <!-- Card 4: Cheryl Anyango Omolo -->
+          <div class="leadership-card fade-in-up">
+            <img src="https://via.placeholder.com/300x300?text=Cheryl+Anyango" alt="Cheryl Anyango Omolo portrait" class="portrait">
+            <h3>Cheryl Anyango Omolo</h3>
+            <p class="role">Board Member</p>
+            <p class="bio">Cheryl contributes to strategic planning, specializing in legal services for the needy. Her work emphasizes empowerment through education on land rights, supporting vulnerable populations in Garissa and Isiolo.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Values / Closing Section -->
+    <section class="section-padding">
+      <div class="container">
+        <h2 class="fade-in-up text-center">Our Core Values</h2>
+        <div class="values-grid">
+          <div class="value-item fade-in-up">
+            <svg class="value-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+            </svg>
+            <h3>Integrity</h3>
+            <p>Upholding ethical standards in all land and environmental advocacy.</p>
+          </div>
+          <div class="value-item fade-in-up">
+            <svg class="value-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 21H3V3h18v18zm-2-2V5H5v14h14z"></path>
+              <circle cx="12" cy="12" r="3"></circle>
+            </svg>
+            <h3>Sustainability</h3>
+            <p>Promoting long-term solutions for semi-arid ecosystems.</p>
+          </div>
+          <div class="value-item fade-in-up">
+            <svg class="value-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"></path>
+            </svg>
+            <h3>Empowerment</h3>
+            <p>Equipping communities with knowledge and rights.</p>
+          </div>
+          <div class="value-item fade-in-up">
+            <svg class="value-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+              <circle cx="9" cy="7" r="4"></circle>
+              <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+              <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+            </svg>
+            <h3>Collaboration</h3>
+            <p>Partnering with governments, locals, and stakeholders.</p>
+          </div>
+        </div>
+        <p class="fade-in-up" style="font-size: 1.2rem; max-width: 700px; margin: 3rem auto 2rem; text-align: center;">At NLI, we are more than an organization—we are a catalyst for change in northern Kenya's challenging landscapes.</p>
+        <div class="fade-in-up text-center">
+          <a href="contact.html" class="btn btn-secondary">Connect with Us</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer placeholder – will be filled by global.js -->
+  <footer></footer>
+
+  <!-- Global JavaScript (loads header/footer, particles, mobile menu) -->
+  <script src="js/global.js"></script>
+  <!-- Page specific JavaScript (parallax, video fallback, scroll animations) -->
+  <script src="js/about.js"></script>
+</body>
+</html>

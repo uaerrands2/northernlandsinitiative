@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | Northern Lands Initiative</title>
+  <meta name="description" content="Contact Northern Lands Initiative for land tenure advisory, environmental programs, partnerships, or support in northern Kenya (Mandera, Garissa, Isiolo, Marsabit, Wajir).">
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+  <!-- Global Styles -->
+  <link rel="stylesheet" href="css/global.css">
+  <!-- Page Specific Styles -->
+  <link rel="stylesheet" href="css/contact.css">
+</head>
+<body>
+  <!-- Header placeholder – will be filled by global.js -->
+  <header></header>
+
+  <main>
+    <!-- Hero Section with video background -->
+    <section class="hero" id="hero">
+      <div class="hero-background">
+        <video 
+          class="hero-media"
+          autoplay
+          muted
+          loop
+          playsinline
+          poster="https://images.unsplash.com/photo-1508186736120-0e1e41d3d8d3?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80">
+          <source src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+      </div>
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <h1 class="hero-title fade-in-up">Contact Us</h1>
+        <p class="hero-subtitle fade-in-up">Advocating Secure Land Tenure for Northern Communities</p>
+        <p class="fade-in-up" style="max-width: 800px; margin: 1.5rem auto;">
+          We welcome inquiries from communities, partners, donors, and individuals interested in land rights, environmental stewardship, or collaboration in northern Kenya. Reach out to discuss advisory services, partnerships, or support.
+        </p>
+        <div class="fade-in-up">
+          <a href="#contact-info" class="btn btn-primary">View Contact Details</a>
+        </div>
+        <button id="hero-play-btn" class="hero-play fade-in-up" style="display: none;">
+          <span>▶</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- Contact Information Section (id="contact-info") -->
+    <section class="section-padding" id="contact-info">
+      <div class="container">
+        <h2 class="fade-in-up text-center">Get in Touch</h2>
+        <div class="contact-grid">
+          <!-- Left column: contact details + map -->
+          <div class="contact-details fade-in-up">
+            <h3>Our Office</h3>
+            <address style="font-style: normal;">
+              <p><strong>Postal Address:</strong> P.O. Box 73309 00200, Nairobi</p>
+              <p><strong>Telephone:</strong> <a href="tel:+254722983783">+254 722 983 783</a></p>
+              <p><strong>Physical Address:</strong> Couper Court, Langata, Nairobi</p>
+              <p><strong>Counties of Operation:</strong> Mandera, Garissa, Isiolo, Marsabit, Wajir</p>
+            </address>
+
+            <!-- Embedded Google Maps (responsive) -->
+            <div class="map-container">
+              <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3988.773123456789!2d36.774859!3d-1.331234!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x182f1b6f8f0f0f0f%3A0x123456789abcdef!2sCouper%20Court%2C%20Langata%2C%20Nairobi!5e0!3m2!1sen!2ske!4v1234567890123!5m2!1sen!2ske" 
+                width="100%" 
+                height="250" 
+                style="border:0; border-radius: 8px;" 
+                allowfullscreen="" 
+                loading="lazy" 
+                referrerpolicy="no-referrer-when-downgrade"
+                title="Map showing Couper Court, Langata, Nairobi">
+              </iframe>
+            </div>
+          </div>
+
+          <!-- Right column: contact form -->
+          <div class="contact-form fade-in-up">
+            <h3>Send a Message</h3>
+            <form id="contact-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+              <!-- honeypot field for spam prevention (Formspree best practice) -->
+              <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
+
+              <div class="form-group">
+                <label for="name">Name *</label>
+                <input type="text" id="name" name="name" required>
+                <div class="error-message" id="error-name"></div>
+              </div>
+
+              <div class="form-group">
+                <label for="email">Email *</label>
+                <input type="email" id="email" name="email" required>
+                <div class="error-message" id="error-email"></div>
+              </div>
+
+              <div class="form-group">
+                <label for="subject">Subject *</label>
+                <input type="text" id="subject" name="subject" required>
+                <div class="error-message" id="error-subject"></div>
+              </div>
+
+              <div class="form-group">
+                <label for="message">Message *</label>
+                <textarea id="message" name="message" rows="6" required></textarea>
+                <div class="error-message" id="error-message"></div>
+              </div>
+
+              <button type="submit" class="btn btn-primary">Send Message</button>
+              <div class="form-status" id="form-status"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Closing Section -->
+    <section class="section-padding bg-light text-center">
+      <div class="container">
+        <p class="fade-in-up" style="font-size: 1.2rem; max-width: 700px; margin: 0 auto;">
+          We respond to all inquiries within 3-5 business days. Thank you for your interest in supporting secure land tenure and environmental management in northern Kenya.
+        </p>
+        <div class="fade-in-up" style="margin-top: 2rem;">
+          <a href="index.html" class="btn btn-secondary">Return to Home</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer placeholder – will be filled by global.js -->
+  <footer></footer>
+
+  <!-- Global JavaScript (loads header/footer, particles, mobile menu) -->
+  <script src="js/global.js"></script>
+  <!-- Page specific JavaScript (parallax, scroll animations, form validation) -->
+  <script src="js/contact.js"></script>
+</body>
+</html>

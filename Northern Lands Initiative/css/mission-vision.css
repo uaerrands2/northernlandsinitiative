@@ -1,0 +1,176 @@
+/* mission-vision.css - specific styles for Mission & Vision page */
+
+/* ------------------------------- */
+/* Hero Section (reuse from index/about) */
+.hero {
+  position: relative;
+  height: 100vh;
+  min-height: 600px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: var(--white);
+  overflow: hidden;
+}
+
+.hero-background {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -2;
+  overflow: hidden;
+}
+
+.hero-media {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 120%;
+  height: 120%;
+  transform: translate(-50%, -50%);
+  object-fit: cover;
+  will-change: transform;
+}
+
+.hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.35);
+  z-index: 1;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 3; /* above overlay and particles (z-index 2) */
+  max-width: 800px;
+  padding: 0 1rem;
+}
+
+.hero-play {
+  margin-top: 1rem;
+  background: rgba(255,255,255,0.9);
+  color: #333;
+  border: none;
+  padding: 0.6rem 1rem;
+  border-radius: 999px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+}
+
+.hero-play:hover {
+  transform: translateY(-2px);
+}
+
+/* ------------------------------- */
+/* Hover scale for images */
+.hover-scale {
+  transition: transform var(--transition), box-shadow var(--transition);
+}
+
+.hover-scale:hover {
+  transform: scale(1.02);
+  box-shadow: 0 12px 24px rgba(0,0,0,0.15);
+}
+
+/* ------------------------------- */
+/* Values grid - same as about page */
+.values-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 2rem;
+  margin: 3rem 0;
+}
+
+.value-item {
+  padding: 2rem 1.5rem;
+  border-radius: 16px;
+  text-align: center;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+  transition: var(--transition);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+/* Value icons */
+.value-icon {
+  width: 60px;
+  height: 60px;
+  color: var(--burnt-orange); /* applies to inline SVGs with currentColor */
+  flex-shrink: 0;
+}
+
+/* Per-card gradients (matching index.html activity cards) */
+.values-grid > .value-item:nth-child(1) {
+  background: linear-gradient(135deg, rgba(204,85,0,0.14), rgba(255,241,224,0.10));
+}
+.values-grid > .value-item:nth-child(2) {
+  background: linear-gradient(135deg, rgba(34,139,34,0.14), rgba(224,255,237,0.10));
+}
+.values-grid > .value-item:nth-child(3) {
+  background: linear-gradient(135deg, rgba(0,123,191,0.12), rgba(230,243,255,0.08));
+}
+.values-grid > .value-item:nth-child(4) {
+  background: linear-gradient(135deg, rgba(153,102,204,0.12), rgba(244,240,255,0.08));
+}
+
+.value-item:hover {
+  transform: translateY(-10px) scale(1.02);
+  box-shadow: 0 22px 45px rgba(0,0,0,0.16);
+}
+
+.value-item h3 {
+  color: #2b2b2b;
+  margin-bottom: 0.75rem;
+  font-size: 1.4rem;
+}
+
+.value-item p {
+  color: #444;
+  font-size: 0.95rem;
+}
+
+/* ------------------------------- */
+/* Responsive adjustments */
+@media (max-width: 1023px) {
+  .values-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 767px) {
+  .hero {
+    background-attachment: scroll; /* disable parallax on mobile */
+    height: 90vh;
+  }
+
+  /* Stack mission/vision grids */
+  .section-padding > .container > div[style*="grid-template-columns: 1fr 1fr;"] {
+    grid-template-columns: 1fr !important;
+    gap: 2rem !important;
+  }
+
+  /* Optional: reorder vision image above text */
+  .order-1 {
+    order: 2;
+  }
+  .order-2 {
+    order: 1;
+  }
+
+  .values-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    max-width: 400px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
